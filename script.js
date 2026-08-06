@@ -9,7 +9,7 @@ import {
 
 const db = window.db;
 
-const DEFAULT_BASE = 56000;
+const DEFAULT_BASE = 6500;
 const PAGE_SIZE = 15;
 
 const state = {
